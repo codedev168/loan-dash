@@ -1,0 +1,26 @@
+{
+  "name": "@codedev168/loan-dash",
+  "version": "1.0.0",
+  "description": "A small utility to produce a loan management dashboard layout (HTML) and helpers.",
+  "main": "src/index.js",
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node test/test.js",
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "loan",
+    "dashboard",
+    "ui",
+    "loan-dash"
+  ],
+  "author": "codedev168",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module"
+}
